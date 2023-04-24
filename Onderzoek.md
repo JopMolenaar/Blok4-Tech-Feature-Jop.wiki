@@ -20,6 +20,9 @@ Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar
 ## Job stories:
 Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde niveau als ik, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien af te spreken om samen te trainen. 
 
+## notes (wat ik kan gebruiken voor mijn idee)
+- socket.io
+
 # Populaire readme's onderzoek
 Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
 - Goede opmaak
