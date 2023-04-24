@@ -18,7 +18,7 @@ Ik wil dit blok graag een chat systeem maken. Daarom heb ik gekozen voor het cal
 Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar 2 mensen kunnen chatten.
 
 ## Job stories:
-Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde niveau als ik, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien kan afspreken om samen te trainen. 
+Wanneer ik ben gematched met een persoon die calisthenics doet op hetzelfde niveau als ik en een beetje in de buurt is, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien kan afspreken om samen te trainen. 
 
 ## Notes (wat ik kan gebruiken voor mijn idee)
 - libary socket.io
