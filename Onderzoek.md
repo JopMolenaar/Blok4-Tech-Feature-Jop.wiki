@@ -21,12 +21,12 @@ Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar
 Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde niveau als ik, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien af te spreken om samen te trainen. 
 
 # Populaire readme's onderzoek
-We moesten kijken naar andere populaire readme's en kijken wat ze allemaal incommon hebben
+Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
 - Goede opmaak
-- Afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben + uitleg
 - Introductie + informatie over het project
-- Install commands voor de terminal
 - Inhoudsopgave
+- Afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben + uitleg
+- Install commands voor de terminal
 - Contributors/ing
 - License 
 - Link naar meer info
