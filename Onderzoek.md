@@ -23,8 +23,9 @@ Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde nive
 # Populaire readme's onderzoek
 We moesten kijken naar andere populaire readme's en kijken wat ze allemaal incommon hebben
 - goede opmaak
-- afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben. 
+- afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben + uitleg
 - introductie + informatie over het project
 - install commands voor de terminal
 - legenda
 - contributors/ ing
+- license 
