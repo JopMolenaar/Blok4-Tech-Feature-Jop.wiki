@@ -21,7 +21,7 @@ Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar
 Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde niveau als ik, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien af te spreken om samen te trainen. 
 
 ## Notes (wat ik kan gebruiken voor mijn idee)
-- socket.io
+- libary socket.io
 
 # Populaire readme's onderzoek
 Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
