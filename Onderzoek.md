@@ -1,5 +1,26 @@
-# populaire readme's onderzoek
+#onderzoek naar wat voor concept, idee ik ga gebruiken
 
+## Ideeën:
+* match kinderen uit groep 8 met middelbare scholen
+* match mensen met sportscholen
+* match mensen met mensen om samen calisthenics buddy’s te worden => in de buurt, binnen of buiten trainen, beetje zelfde niveau etc
+* match mensen met mensen (chat)
+* match mensen met honden (chat bot), de bot is ingesteld op de instellingen van de hond. 
+
+## Welke functie kan ik doen?
+* Log in
+* match systeem
+* liken
+* chat 
+
+Ik wil dit blok graag een chat systeem maken. Daarom heb ik gekozen voor het calisthenics idee. Het idee is dat 2 personen met elkaar worden gematched en dan kunnen chatten om onder andere leuke plekken te delen, kennis te delen en mogelijk samen te kunnen trainen. Als je gematched bent met een persoon krijg je een popup en komt diegene in je contactenlijst te staan naast de chat (net zoals whatsapp).
+
+Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar 2 mensen kunnen chatten.
+
+## Job stories:
+Wanneer ik ben gematched met een persoon die calisthenics doet om hetzelfde niveau als ik, wil ik chatten, zodat ik leuke plekken kan uitwisselen en misschien af te spreken om samen te trainen. 
+
+# populaire readme's onderzoek
 We moesten kijken naar andere populaire readme's en kijken wat ze allemaal incommon hebben
 - goede opmaak
 - afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben. 
