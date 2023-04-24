@@ -1,4 +1,4 @@
-# onderzoek naar wat voor concept, idee ik ga gebruiken
+# Wat voor concept, idee ga ik gebruiken
 
 ## Ideeën:
 * match kinderen uit groep 8 met middelbare scholen
