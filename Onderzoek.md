@@ -31,7 +31,7 @@ Wanneer ik ben gematched met een persoon die calisthenics doet op hetzelfde nive
 - Chat id
 > user1 id + user2 id = chat id
 
-Je kiest eerst welke gebruiker je bent, (een soort fake inlog). Hierdoor krijg je je bijbehorende id die noodzakelijk is voor de chat id.
+Je kiest eerst welke gebruiker je bent (een soort fake inlog). Hierdoor krijg je je bijbehorende id die noodzakelijk is voor de chat id.
 
 
 
