@@ -81,3 +81,9 @@ postman
 
 ## Hoe pas ik dit toe op mijn app?
 Als je javascript disabled in de browser kan je geen berichten meer sturen. Een fallback die ik hiervoor zou kunnen maken is dat je een melding krijgt of er iets op het scherm verschijnt dat je berichten niet meer a sturen. Ik denk ook niet dat je je berichten kan lezen als je de pagina refreshed als je javascript hebt disabled. Dit zou je misschien kunnen oplossen door de chat steeds op te slaan en op een manier toch blijft laten zien. 
+
+
+## Wat voor een API kan ik gebruiken voor mijn feature? 
+- Websocket => kan zorgen dat er een connectie kan ontstaan tussen 2 schermen volgensmij
+- Gif api => kun je leuke dingen mee doen in de chat. Bijvoorbeeld filteren op woorden in de chats die zijn gestuurd en dan op het woord dat is gevonden zoeken naar een gif en die als achtergrond neer zetten. 
+- screen kantelen api, handig voor telefoons.
