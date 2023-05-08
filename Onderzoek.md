@@ -54,10 +54,10 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 # Welke license wil ik hebben voor mijn website?
 
 # Hoe kan ik mijn VS code naar mijn hand zetten?
-Beautify extentie? voor formatting
 Ander font
 kleuren
 handige extenties?
 
-linters: kijkt naar wat de code betekent en zoekt voor bugs etc.
+Beautify extentie? voor formatting
+linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
 
