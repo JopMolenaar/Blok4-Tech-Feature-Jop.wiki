@@ -22,12 +22,20 @@ Wanneer ik ben gematched met een persoon die calisthenics doet op hetzelfde nive
 
 ## Notes (wat ik kan gebruiken voor mijn idee)
 - libary socket.io
+
+
 ## data structuur van de data uit mijn website
 - User id 
 > Geconnect met Naam en allemaal andere data
 
 - Chat id
 > user1 id + user2 id = chat id
+
+Je kiest eerst welke gebruiker je bent, hierdoor krijg je je bijbehorende id die noodzakelijk is voor de chat id.
+
+
+
+
 
 # Populaire readme's onderzoek
 Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
@@ -43,3 +51,4 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 
 # Wat voor template engine wil ik gebruiken voor mijn website?
 
+# Welke license wil ik hebben voor mijn website?
