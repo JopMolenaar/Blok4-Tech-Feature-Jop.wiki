@@ -54,13 +54,15 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 # Welke license wil ik hebben voor mijn website?
 
 # Hoe kan ik mijn VS code naar mijn hand zetten?
-Ander font
-kleuren
-handige extenties?
+## Ander font?
 
-Beautify extentie? voor formatting
-linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
-## eslint in de repository of niet?
+## Wat voor soort kleuren zijn er, en valt er een in de smaak?
+
+## Zijn er nog handige extenties die ik kan gebruiken?
+
+## Beautify extentie? voor formatting
+## linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
+### eslint in de repository of niet?
 
 
 # noncode tools 
