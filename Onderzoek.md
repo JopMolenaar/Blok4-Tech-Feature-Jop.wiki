@@ -13,7 +13,7 @@
 * Liken
 * Chat 
 
-Ik wil dit blok graag een chat systeem maken. Daarom heb ik gekozen voor het calisthenics idee. Het idee is dat 2 personen met elkaar worden gematched en dan kunnen chatten om onder andere leuke plekken te delen, kennis te delen en mogelijk samen te kunnen trainen. Als je gematched bent met een persoon krijg je een popup en komt diegene in je contactenlijst te staan naast de chat (net zoals whatsapp).
+Ik wil dit blok graag een chat systeem maken. Dit ga ik doen met het calisthenics idee. Het idee is dat 2 personen met elkaar worden gematched en dan kunnen chatten om onder andere leuke plekken te delen, kennis te delen en mogelijk samen te kunnen trainen. Als je gematched bent met een persoon krijg je een popup en komt diegene in je contactenlijst te staan naast de chat (net zoals whatsapp).
 
 Match mensen met mensen:  animatie gematched => knop “chat” => een chat waar 2 mensen kunnen chatten.
 
