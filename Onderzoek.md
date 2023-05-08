@@ -52,3 +52,12 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 # Wat voor template engine wil ik gebruiken voor mijn website?
 
 # Welke license wil ik hebben voor mijn website?
+
+# Hoe kan ik mijn VS code naar mijn hand zetten?
+Beautify extentie? voor formatting
+Ander font
+kleuren
+handige extenties?
+
+linters: kijkt naar wat de code betekent en zoekt voor bugs etc.
+
