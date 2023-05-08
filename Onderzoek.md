@@ -72,4 +72,12 @@ Eerst had ik gezegd: nee, het is een file met een punt ervoor en die zet je mees
 # Non code tools 
 postman
 
+# progressive enhancements onderzoek
+## Wat is het?
+
+- whatsapp
+- nog een chat app
+
+## Hoe pas ik dit toe op mijn app?
+
 
