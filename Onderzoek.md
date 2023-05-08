@@ -58,12 +58,16 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 
 ## Wat voor soort kleuren zijn er, en valt er een in de smaak?
 
-## Zijn er nog handige extenties die ik kan gebruiken?
+## Zijn er nog handige extensies die ik kan gebruiken?
 
-## Beautify extentie? voor formatting
+## Beautify extensie voor formatting?
+In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en geporbeerd een beetje aan te passen. Ik wilde bijvoorbeeld dat hij automatisch ging formatten als ik de file save. 
+
 ## linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
-### eslint in de repository of niet?
+Wat is een linter en wat voor linter zou ik gebruiken?
 
+### eslint in de repository of niet?
+Eerst had ik gezegd: nee, het is een file met een punt ervoor en die zet je meestal in je .gitignore zodat het niet in je repo komt. Maar als je in een groep werkt en iedereen gebruikt een andere regels over hoe diegene zijn/haar code schrijft wordt het een zooitje. Het is dan handig om hem wel in de repo te zetten zodat iedereen dezelfde styling regels gebruikt. Wat mijn feature betreft werk ik alleen dus is het niet nodig. In de laatste 3 weken van dit blok werk je wel in een team dus dan zetten we met zn alle wel een eslint file in de repo wat mij betreft zodat het dan geen zooitje wordt. 
 
 # noncode tools 
 postman
