@@ -52,6 +52,7 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 # Wat voor template engine wil ik gebruiken voor mijn website?
 
 # Welke license wil ik hebben voor mijn website?
+Een license laat zien wat anderen mogen doen met jou code. Je hebt een aantal licenses waaruit je kan kiezen en ik heb de GNU General Public License v3.0 gekozen. Dit komt omdat er meer conditions in zitten dan de MIT license. 
 
 # Hoe kan ik mijn VS code naar mijn hand zetten?
 ## Ander font?
@@ -61,7 +62,7 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 ## Zijn er nog handige extensies die ik kan gebruiken?
 
 ## Beautify extensie voor formatting?
-In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en geprobeert een beetje aan te passen. Ik wilde bijvoorbeeld dat hij automatisch ging formatten als ik de file save. 
+In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en geprobeerd een beetje aan te passen. Ik wilde bijvoorbeeld dat hij automatisch ging formatten als ik de file save. 
 
 ## Linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
 Wat is een linter en wat voor linter zou ik gebruiken?
@@ -76,8 +77,7 @@ postman
 ## Wat is het?
 
 - whatsapp
-- nog een chat app
+- snapchat
 
 ## Hoe pas ik dit toe op mijn app?
-
-
+Als je javascript disabled in de browser kan je geen berichten meer sturen. Een fallback die ik hiervoor zou kunnen maken is dat je een melding krijgt of er iets op het scherm verschijnt dat je berichten niet meer a sturen. Ik denk ook niet dat je je berichten kan lezen als je de pagina refreshed als je javascript hebt disabled. Dit zou je misschien kunnen oplossen door de chat steeds op te slaan en op een manier toch blijft laten zien. 
