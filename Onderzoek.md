@@ -50,22 +50,24 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 
 
 # Wat voor template engine wil ik gebruiken voor mijn website?
+Een template engine is een libary of framework waar je dynamische websites mee kan maken. Dit komt doordat in de templates plaatsen zijn waar content in komt maar nog niet hardcoded erin staat. Wat daarin komt te staan is afhankelijk van de gebruiker. Er zijn meerdere template engines zoals Handlebars, Pug, EJS, Squirrelly en nog veel meer. Ik heb er een aantal van deze bekeken en heb uiteindelijk Handlebars gekozen. Dit komt doordat de markdown simpel is en er is genoeg documentatie. Pug vond ik heel verwarrend, bij die taal zijn alle tekens om de elementen weggehaald dus dat was voor mij sowieso geen optie. Ik heb niet voor EJS gekozen omdat ik die een rare markdown vond hebben. 
 
 # Welke license wil ik hebben voor mijn website?
-Een license laat zien wat anderen mogen doen met jou code. Je hebt een aantal licenses waaruit je kan kiezen en ik heb de GNU General Public License v3.0 gekozen. Dit komt omdat er meer conditions in zitten dan de MIT license, en meerdere die ik in mijn license wil hebben zoals  same license en state changes.
+Een license laat zien wat anderen mogen doen met jou code. Je hebt een aantal licenses waaruit je kan kiezen en ik heb de GNU General Public License v3.0 gekozen. Dit komt omdat er meer conditions in zitten dan de MIT license, en meerdere die ik in mijn license wil hebben zoals "same license" en "state changes".
 
 # Hoe kan ik mijn VS code naar mijn hand zetten?
-## Ander font?
-
-## Wat voor soort kleuren zijn er, en valt er een in de smaak?
+## Ander font en/of thema?
+Ik heb gekeken naar andere thema's maar vindt het standaard thema toch echt het duidelijkst. De kleuren zijn duidelijk, alles is duidelijk aangegeven en op het internet worden vaak voorbeelden gegeven met dit thema dus kan je het makkelijker herkennen en hoef je geen overstap te maken in je hoofd. Het font wat ik nu gebruik is Menlo, Monaco, 'Courier New', monospace. Van die 4 vindt ik Menlo overduidelijk de duidelijkste en ik ben ook niet van plan om die te veranderen. 
 
 ## Zijn er nog handige extensies die ik kan gebruiken?
 
-## Beautify extensie voor formatting?
-In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en geprobeerd een beetje aan te passen. Ik wilde bijvoorbeeld dat hij automatisch ging formatten als ik de file save. 
+## Format extensie
+In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en een beetje aangepast door een .prettierrc.json toe te voegen en daar regels in over te schrijven die als default op iets anders staan. Ook wilde ik dat hij automatisch ging formatten als ik de file save, dit is ook gelukt.
 
-## Linters: kijkt naar wat de code betekent en zoekt voor bugs etc. Hanteert ook regels die je zelf hebt verzonnen. 
-Wat is een linter en wat voor linter zou ik gebruiken?
+## Linters: kijken naar wat de code betekent, checken je code en zoeken voor bugs en errors etc. De linter hanteert regels die je zelf hebt aangegeven. 
+## Wat voor linter zou ik gebruiken?
+Bekende linters zijn onderandere:
+Ik heb voor Eslint gekozen want, 
 
 ### Eslint in de repository of niet?
 Eerst had ik gezegd: nee, het is een file met een punt ervoor en die zet je meestal in je .gitignore zodat het niet in je repo komt. Maar als je in een groep werkt en iedereen gebruikt een andere regels over hoe diegene zijn/haar code schrijft wordt het een zooitje. Het is dan handig om hem wel in de repo te zetten zodat iedereen dezelfde styling regels gebruikt. Wat mijn feature betreft werk ik alleen dus is het niet nodig. In de laatste 3 weken van dit blok werk je wel in een team dus dan zetten we met z'n alle wel een eslint file in de repo wat mij betreft zodat het dan geen zooitje wordt. 
