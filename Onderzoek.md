@@ -28,8 +28,7 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 - Link naar meer info
 
 
-# Wat voor template engine wil ik gebruiken voor mijn website?
-Een template engine is een libary of framework waar je dynamische websites mee kan maken. Dit komt doordat in de templates plaatsen zijn waar content in komt maar nog niet hardcoded erin staat. Wat daarin komt te staan is afhankelijk van de gebruiker. Er zijn meerdere template engines zoals Handlebars, Pug, EJS, Squirrelly en nog veel meer. Ik heb er een aantal van deze bekeken en heb uiteindelijk Handlebars gekozen. Dit komt doordat de markdown simpel is en er is genoeg documentatie. Pug vond ik heel verwarrend, bij die taal zijn alle tekens om de elementen weggehaald dus dat was voor mij sowieso geen optie. Ik heb niet voor EJS gekozen omdat ik die een rare markdown vond hebben. 
+
 
 # Welke license wil ik hebben voor mijn website?
 Een license laat zien wat anderen mogen doen met jou code. Je hebt een aantal licenses waaruit je kan kiezen en ik heb de GNU General Public License v3.0 gekozen. Dit komt omdat er meer conditions in zitten dan de MIT license, en meerdere die ik in mijn license wil hebben zoals "same license" en "state changes".
