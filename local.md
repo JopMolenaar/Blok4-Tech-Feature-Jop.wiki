@@ -6,3 +6,17 @@ Ik heb gekeken naar andere thema's maar vindt het standaard thema toch echt het 
 
 ## Format extensie
 In de les werd beautify als voorbeeld gebruikt maar toen ik het opzocht werd die niet meer bijgehouden. Toen heb ik wat research gedaan naar welke extensie populair was voor formatting van je code en dat was "prettier". Deze heb ik gedownload en een beetje aangepast door een .prettierrc.json toe te voegen en daar regels in over te schrijven die als default op iets anders staan. Ook wilde ik dat hij automatisch ging formatten als ik de file save, dit is ook gelukt.
+
+# Populaire readme's onderzoek
+Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
+- Goede opmaak
+- Introductie + informatie over het project
+- Inhoudsopgave
+- Afbeeldingen/ audio/ code/ linkjes die met het project te maken hebben + uitleg
+- Install commands voor de terminal
+- Contributors/ing
+- License 
+- Link naar meer info
+
+# Non code tools 
+postman
