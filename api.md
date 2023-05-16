@@ -1,5 +1,6 @@
 ## Wat zijn api's? 
 ...
+## web api's en externe api's
 
 ## Wat voor een API kan ik gebruiken voor mijn feature? 
 - Websocket => kan zorgen dat er een connectie kan ontstaan tussen 2 schermen volgensmij
