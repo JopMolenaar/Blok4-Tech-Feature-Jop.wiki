@@ -1,13 +1,19 @@
 # progressive enhancements onderzoek
 ## Wat is het?
-
-- whatsapp
-- snapchat
-## Component
-Een chat, wat moet blijven werken is het versturen van de chat + het zien en scrollen van de verstuurde berichten en het kunnen zien van de contacten + chat
-
-## wat is progressive enhancement 
 3 lagen ...
 
+## Voorbeelden uit bestaande applicaties
+- whatsapp
+- snapchat
+
+## Component
+Een form, een lijst, een filter functie.
+Als je javascript uitzet in de browser moet je de lijst kunnen blijven zien, zou je alsnog naar de pagina kunnen waar je locaties kan toevoegen maar je kan niet meer filteren, kan je niet meer iets posten (waarnschijnlijk).
+
 ## Hoe pas ik dit toe op mijn app?
-Als je javascript disabled in de browser kan je geen berichten meer sturen. Een fallback die ik hiervoor zou kunnen maken is dat je een melding krijgt of er iets op het scherm verschijnt dat je berichten niet meer a sturen. Ik denk ook niet dat je je berichten kan lezen als je de pagina refreshed als je javascript hebt disabled. Dit zou je misschien kunnen oplossen door de chat steeds op te slaan en op een manier toch blijft laten zien. 
+js fallback:
+De button disableen als je javascript uit doet bij het invullen van de form.
+
+css fallback:
+
+
