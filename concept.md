@@ -1,6 +1,6 @@
 Wat voor concept, idee ga ik gebruiken?
 
-## Ideeën:
+# Ideeën:
 Ik heb een aantal ideen voor een match applicatie en dat zijn:
 * Match kinderen uit groep 8 met middelbare scholen
 > Basischool kinderen, speelse look en feel (niet formeel want de stap naar een school is als groot en dit maakt ze misschien dan nog zenuwachtiger), interacties: interesses opgeven + filteren
