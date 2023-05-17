@@ -12,4 +12,11 @@ Voor het idee dat ik heb maak ik een job stories voor features.
 
 * Wanneer ik samen wil trainen met andere mensen die calisthenics doen, wil ik mijn voorkeuren kunnen opgeven, zodat ik hierop kan matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn.
 
+* Wanneer ik feedback of advies wil vragen, wil ik bepaalde mensen een chat willen kunnen sturen, zodat ik feedback of advies kan vragen.
+
+* Wanneer ik nieuwe calisthenics locaties wil ontdekken, wil ik naar een pagina in de app waar mensen locaties kunnen toevoegen, zodat ik antwoord kan krijgen met een locatie daarin die ik kan bezoeken.
+
+* Wanneer ik nieuwe calisthenics locaties wil ontdekken, wil ik naar een pagina in de app waar mensen locaties kunnen toevoegen, zodat ik een locatie daarin kan bezoeken.
+
+____________
 Ik wil dit blok graag een chat systeem maken. Hiervoor heb ik gekozen aangezien de vorige programmeer vakken mij heel goed af gingen met een 9, een 8,5 en een 8,5, en ik had gehoord dat een chat feature uitdagend is en het is natuurlijk cool als je chat feature hebt kunnen maken. 
