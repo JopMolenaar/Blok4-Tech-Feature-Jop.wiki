@@ -6,6 +6,10 @@ Deze moet ik opdelen in requirements
 * pagina waar je locaties kan toevoegen
 > Adres typen - live locatie gebruiken - afbeelding toevoegen - beschrijving toevoegen - met # aangeven wat er is kwa toestellen
 * Pagina waar alle toegevoegde locaties op komen
+> Een duidelijke lijst met de benodigde info die je in een oogopslag moet kunnen zien
 * filteren
 > op locaties, toestellen, km vanaf je live locatie?
 * Duidelijke interface
+> De interface moet voor zich spreken
+* Het moet snel laden
+> Dit kan ik misschien oplossen door een limit toe te voegen waardoor die maar een deel van de locaties laad, en als je op "load more" klikt laadt de applicatie meer.
