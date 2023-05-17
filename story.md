@@ -8,8 +8,8 @@ In de match applicatie zitten veel features, met dit blok kies je een feature en
 ## Job stories
 Voor het idee dat ik heb maak ik een job stories voor features.
 
-* Wanneer ik samen met andere mensen die calisthenics doen wil trainen, wil ik kunnen matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
-* Wanneer ik samen met andere mensen die calisthenics doen wil trainen, wil ik kunnen matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
-* Wanneer ik samen met andere mensen die calisthenics doen wil trainen, wil ik kunnen matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. * Wanneer ik samen met andere mensen die calisthenics doen wil trainen, wil ik kunnen matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
+* Wanneer ik samen wil trainen met andere mensen die calisthenics doen, wil ik kunnen chatten met mensen, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
+
+* Wanneer ik samen wil trainen met andere mensen die calisthenics doen, wil ik mijn voorkeuren kunnen opgeven, zodat ik hierop kan matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn.
 
 Ik wil dit blok graag een chat systeem maken. Hiervoor heb ik gekozen aangezien de vorige programmeer vakken mij heel goed af gingen met een 9, een 8,5 en een 8,5, en ik had gehoord dat een chat feature uitdagend is en het is natuurlijk cool als je chat feature hebt kunnen maken. 
