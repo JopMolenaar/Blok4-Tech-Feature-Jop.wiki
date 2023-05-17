@@ -1,11 +1,11 @@
-### Welke feature kan ik onder andere doen?
+# Welke feature kan ik onder andere doen?
 In de match applicatie zitten veel features, met dit blok kies je een feature en ga je die maken. Je kan onder andere kiezen uit:
 * Log in
 * Match systeem
 * Liken
 * Chat 
 
-## Job stories
+# Job stories
 Voor het idee dat ik heb maak ik een job stories voor features.
 
 * Wanneer ik samen wil trainen met andere mensen die calisthenics doen, wil ik kunnen chatten met mensen, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
