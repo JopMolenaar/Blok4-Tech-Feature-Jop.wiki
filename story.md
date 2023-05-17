@@ -1,9 +1,10 @@
 # Welke feature kan ik onder andere doen?
 In de match applicatie zitten veel features, met dit blok kies je een feature en ga je die maken. Je kan onder andere kiezen uit:
-* Log in
+* Log in/ registreren
 * Match systeem
 * Liken
 * Chat 
+* Form
 
 # Job stories
 Voor het idee dat ik heb maak ik een job stories voor features.
