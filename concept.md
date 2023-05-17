@@ -18,16 +18,3 @@ Het idee dat ik heb gekozen is: "Match mensen met mensen om samen calisthenics b
 Dit idee heb ik gekozen omdat hier mijn eigen interesses het meest naar uit gaan en ik zelf ook calisthenics doe. 
 
 Maar wat is calisthenics? Calisthenics is krachttraining met je eigen lichaamsgewicht. Denk aan pushups, pullups, dips, squats en handstands. Als deze oefeningen te makkelijk worden kan je deze moeilijker maken door bijvoorbeeld handstandpushups, muscleups en pistolsquats te doen. Maar waar calisthenics vooral bekend om staat is zijn skills zoals frontlever en planche. Wat het mooie maakt aan calisthenics is dat je het overal kan doen, buiten in een park, op je eigen kamer, in de tuin, de gym, noem het maar op. Hier draait een hele community omheen waar mensen samen trainen, elkaars limits pushen en elkaar veel feedback geven. Veel mensen die starten met calisthenics, starten op hun kamer. Door mijn match website wil ik deze mensen met dezelfde passie samen laten komen om met elkaar te trainen, elkaars limits pushen en elkaar feedback te kunnen geven
-
-
-## Job stories
-Voor het idee dat ik heb maak ik een job stories voor features.
-### Welke feature kan ik onder andere doen?
-In de match applicatie zitten veel features, met dit blok kies je een feature en ga je die maken. Je kan onder andere kiezen uit:
-* Log in
-* Match systeem
-* Liken
-* Chat 
-* Wanneer ik samen met andere mensen die calisthenics doen wil trainen, wil ik kunnen matchen op mensen die ongeveer op mijn level zitten en in de buurt zijn, zodat ik leuke plekken kan uitwisselen en kan afspreken om samen te trainen. 
-
-Ik wil dit blok graag een chat systeem maken. Hiervoor heb ik gekozen aangezien de vorige programmeer vakken mij heel goed af gingen met een 9, een 8,5 en een 8,5, en ik had gehoord dat een chat feature uitdagend is en het is natuurlijk cool als je chat feature hebt kunnen maken. 
