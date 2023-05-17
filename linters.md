@@ -1,4 +1,5 @@
-# Linters: kijken naar wat de code betekent, hoe het eruit ziet, checken je code en zoeken voor bugs en errors etc. De linter hanteert regels die je zelf hebt aangegeven. 
+#vLinters 
+Linters kijken naar wat de code betekent, hoe het eruit ziet, checken je code en zoeken voor bugs en errors etc. De linter hanteert regels die je zelf hebt aangegeven. 
 ## Wat voor linter zou ik gebruiken?
 Bekende linters zijn onderandere:
 Ik heb voor Eslint gekozen want, 
