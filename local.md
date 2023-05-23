@@ -20,3 +20,9 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 
 # Non code tools 
 postman
+
+#code quality
+es6 vs es5
+coding principles = classes vs id's, em vs px, etc
+autoprefixer voor css => voor alle browsers
+etc
