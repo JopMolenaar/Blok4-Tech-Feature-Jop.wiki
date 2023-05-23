@@ -30,10 +30,12 @@ Maar waarom zou je goeie kwaliteit code willen schijven? Je wilt dit doen omdat:
 
 Wat je kan doe is het gebruiken van coding principles, dat zijn:
 
-- Maak een keuze tussen rem, em, px en wees consistent hiermee (css)
+- Maak een keuze tussen rem, em, px en wees consistent hiermee (css).
+
 Mijn voorkeur gaat uit naar em i.p.v px aangezien er veel soorten schermen zijn met verschillende resoluties. Dit maakt het meer compatible met andere schermen. Wel gebruik ik soms voor absolute aantallen die altijd dezelfde breedte of hoogte moeten zijn px. 
 
-- Maak een keuze hoe je je variabelen een naam gaat geven (Geldt voor classes, id's en variabelen in Javascript)
+- Maak een keuze hoe je je variabelen een naam gaat geven (Geldt voor classes, id's en variabelen in Javascript).
+
 Ik maak de keuze om het in het engels te doen aangezien het hele bedrijfsleven dat doet en dan is de overstap naar het bedrijfsleven minder groot en heb ik het mezelf al aangeleerd. Ook schrijf ik ze allemaal camelcase, dit houdt in dat je voor een nieuw woord een hoofdletter gebruikt zoals dit WaardoorHetAlsNogLeesBaarIs. Ook geef ik mijn variabele een zinvolle naam waaruit de mening duidelijk is en blijft. Wat ook handig is is dat je nooit zomaar nummers moet gebruiken voor iets. Een voorbeeld hiervan is als je bijvoorbeeld 100 keer een loop wilt laten afspelen omdat je bijvoorbeeld 100 elementen wilt maken. Dat ziet er zo uit: 
 ```ruby
 for (let index = 0; index < 100; index++) {
