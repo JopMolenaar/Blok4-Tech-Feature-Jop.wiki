@@ -2,14 +2,17 @@ De jobstory was:
 * Wanneer ik nieuwe calisthenics locaties wil ontdekken, wil ik naar een pagina in de app waar mensen locaties kunnen toevoegen, zodat ik een locatie daarin kan bezoeken.
 
 # Requirements list
+
 De jobstory moest ik opdelen in requirements en dat zijn geworden:
 * pagina waar je locaties kan toevoegen, adres typen - live locatie gebruiken - afbeelding toevoegen - beschrijving toevoegen - met # aangeven wat er is kwa toestellen
 * Pagina waar alle toegevoegde locaties op komen, een duidelijke lijst met de benodigde info die je in een oogopslag moet kunnen zien
-* Kunnen filteren, op locaties, toestellen, km vanaf je live locatie?
 * Duidelijke interface, de interface moet voor zich spreken
+* Een check of je alles hebt ingevuld in de form
+* Duidelijk aangegeven fout meldingen
+* De applicatie moet binnen 0.1 seconde laden
+Should have:
+* Kunnen filteren, op locaties, toestellen, 
 
-
-
-
-* Het moet snel laden
-> Dit kan ik misschien oplossen door een limit toe te voegen waardoor die maar een deel van de locaties laad, en als je op "load more" klikt laadt de applicatie meer.
+Could Have:
+* kunnen filteren op km vanaf je live locatie
+* Optie om meer locaties te laden omdat je de lijst vanaf de backend limit tot 40.
