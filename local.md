@@ -2,11 +2,8 @@
 ## Ander font en/of thema?
 Ik heb gekeken naar andere thema's maar vindt het standaard thema toch echt het duidelijkst. De kleuren zijn duidelijk, alles is duidelijk aangegeven en op het internet worden vaak voorbeelden gegeven met dit thema dus kan je het makkelijker herkennen en hoef je geen overstap te maken in je hoofd. Het font wat ik nu gebruik is Menlo, Monaco, 'Courier New', monospace. Van die 4 vindt ik Menlo overduidelijk de duidelijkste en ik ben ook niet van plan om die te veranderen. 
 
-## Zijn er nog handige extensies die ik kan gebruiken?
-...
-
 # Populaire readme's onderzoek
-Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken.
+Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon hebben en wat ik ook kan gebruiken voor mijn feature
 - Goede opmaak
 - Introductie + informatie over het project
 - Inhoudsopgave
@@ -15,6 +12,7 @@ Ik heb gekeken naar andere populaire readme's en kijken wat ze allemaal incommon
 - Contributors/ing
 - License 
 - Link naar meer info
+Deze punten probeer ik allemaal te verwerken in mijn readme.
 
 # Code quality
 Als je code schrijft moet dit van goeie kwaliteit zijn, natuurlijk wordt de kwaliteit van de code steeds beter nadat je steeds meer hebt gecodeerd doordat je steeds meer kennis krijgt en dit kan toepassen. Maar er zijn ook een aantal regels die je kan toepassen waardoor de kwaliteit van je code meteen wordt verhoogt. 
@@ -26,13 +24,9 @@ Maar waarom zou je goeie kwaliteit code willen schijven? Je wilt dit doen omdat:
 ## Wat kan je doen?
 Wat je kan doe is het gebruiken van coding principles, dat zijn:
 
-- Maak een keuze tussen rem, em, px en wees consistent hiermee (css).
+- Maak een keuze tussen rem, em, px en wees consistent hiermee (css). Mijn voorkeur gaat uit naar em i.p.v px aangezien er veel soorten schermen zijn met verschillende resoluties. Dit maakt het meer compatible met andere schermen. Wel gebruik ik soms voor absolute aantallen die altijd dezelfde breedte of hoogte moeten zijn px. 
 
-Mijn voorkeur gaat uit naar em i.p.v px aangezien er veel soorten schermen zijn met verschillende resoluties. Dit maakt het meer compatible met andere schermen. Wel gebruik ik soms voor absolute aantallen die altijd dezelfde breedte of hoogte moeten zijn px. 
-
-- Maak een keuze hoe je je variabelen een naam gaat geven (Geldt voor classes, id's en variabelen in Javascript).
-
-Ik maak de keuze om het in het engels te doen aangezien het hele bedrijfsleven dat doet en dan is de overstap naar het bedrijfsleven minder groot en heb ik het mezelf al aangeleerd. Ook schrijf ik ze allemaal camelcase, dit houdt in dat je voor een nieuw woord een hoofdletter gebruikt zoals dit WaardoorHetAlsNogLeesBaarIs. Ook geef ik mijn variabele een zinvolle naam waaruit de mening duidelijk is en blijft. Wat ook handig is is dat je nooit zomaar nummers moet gebruiken voor iets. Een voorbeeld hiervan is als je bijvoorbeeld 100 keer een loop wilt laten afspelen omdat je bijvoorbeeld 100 elementen wilt maken. Dat ziet er zo uit: 
+- Maak een keuze hoe je je variabelen een naam gaat geven (Geldt voor classes, id's en variabelen in Javascript). Ik maak de keuze om het in het engels te doen aangezien het hele bedrijfsleven dat doet en dan is de overstap naar het bedrijfsleven minder groot en heb ik het mezelf al aangeleerd. Ook schrijf ik ze allemaal camelcase, dit houdt in dat je voor een nieuw woord een hoofdletter gebruikt zoals dit WaardoorHetAlsNogLeesBaarIs. Ook geef ik mijn variabele een zinvolle naam waaruit de mening duidelijk is en blijft. Wat ook handig is is dat je nooit zomaar nummers moet gebruiken voor iets. Een voorbeeld hiervan is als je bijvoorbeeld 100 keer een loop wilt laten afspelen omdat je bijvoorbeeld 100 elementen wilt maken. Dat ziet er zo uit: 
 ```ruby
 for (let index = 0; index < 100; index++) {
     const element = document.createElement("div")
@@ -81,5 +75,23 @@ demo();
 ```
 Ook kun je ```let``` niet 2 of meer keer definieren en var wel. Daarnaast zijn er nog wat andere regels maar de conclusie is dat ```let``` netter is om te gebruiken omdat er minder kans is dat je fouten daarmee maakt dan met ```var```. 
 
-Het 2de verschil zit in de functies. ```nog verder aan schrijven```
-
+Het 2de verschil zit in de functies. In ES5 schrijf je een functie zo:
+```ruby 
+function sum() {
+    return 1 + 10
+}
+sum()
+```
+In ES6 hoef je "function" niet meer te schrijven om een functie aan te geven. Dit geef je nu aan met ```=>``` zoals dit:
+```ruby
+const sum = () => {
+    return 1 + 10
+}
+sum()
+```
+Dit zou je zelf ook op een regel kunnen schrijven.
+```ruby
+const sum = () => 1 + 10
+sum()
+```
+Voor dit soort functies is dat handig want het neemt maar 1 lijn op. Echter als je functie meer inhoud heeft is het veel leesbaarder als je het op de manier daarboven doet. Don't over simplify things!
