@@ -3,3 +3,6 @@ Voor de design en styling heb ik tijdens de andere programmeer vakken van cmd cs
 Wat de styling van de website wordt is een clean interface zonder al te veel afleiding, calisthenics hangt samen met bodycontrol en balans waar je geconcentreerd voor moet zijn, anders verlies je natuurlijk je balans. Deze rustige en geconcentreerde look en feel ga ik proberen te maken in mijn feature. 
 
 Hoe mijn design eruit zou komen te zien is:
+
+![locatiePagina](https://github.com/JopMolenaar/Blok4-Tech-Feature-Jop/assets/112875494/c0a5cd35-8f0b-4030-a189-9f17eeb09ad8)
+![addPagina](https://github.com/JopMolenaar/Blok4-Tech-Feature-Jop/assets/112875494/d68efb5b-c0d0-4561-acbb-955630ac83b0)
