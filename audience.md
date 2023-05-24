@@ -6,3 +6,5 @@ Wat deze gebruikers willen zijn onderanderen:
 * Het kunnen chatten en afspreken om samen te trainen
 * Het kunnen chatten en feedback vragen
 * Het kunnen matchen met anderen op basis van skill levels en interesses in skills
+
+Calisthenics hangt onder andere samen met body control and dat is vaak weer concentratie, rust en balans. Dit gevoel wil ik terug brengen in mijn feature.
