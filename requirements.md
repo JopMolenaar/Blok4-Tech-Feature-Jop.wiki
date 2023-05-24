@@ -5,7 +5,7 @@ De jobstory was:
 De jobstory moest ik opdelen in requirements en dat zijn geworden:
 * pagina waar je locaties kan toevoegen, adres typen - live locatie gebruiken - afbeelding toevoegen - beschrijving toevoegen - met # aangeven wat er is kwa toestellen
 * Pagina waar alle toegevoegde locaties op komen, een duidelijke lijst met de benodigde info die je in een oogopslag moet kunnen zien
-* Kunnen filteren, kunnen filteren op locaties, toestellen, km vanaf je live locatie?
+* Kunnen filteren, op locaties, toestellen, km vanaf je live locatie?
 * Duidelijke interface, de interface moet voor zich spreken
 
 
