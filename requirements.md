@@ -3,6 +3,7 @@ De jobstory was:
 
 # Requirements list
 De jobstory moest ik opdelen in requirements en dat zijn geworden:
+
 Must have:
 * pagina waar je locaties kan toevoegen, adres typen - live locatie gebruiken - afbeelding toevoegen - beschrijving toevoegen - met # aangeven wat er is kwa toestellen
 * Pagina waar alle toegevoegde locaties op komen, een duidelijke lijst met de benodigde info die je in een oogopslag moet kunnen zien
