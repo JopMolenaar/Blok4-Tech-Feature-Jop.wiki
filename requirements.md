@@ -11,6 +11,7 @@ Must have:
 * Een check of je alles hebt ingevuld in de form
 * Duidelijk aangegeven fout meldingen
 * De applicatie moet binnen 0.1 seconde laden
+
 Should have:
 * Kunnen filteren, op locaties, toestellen, 
 
