@@ -3,7 +3,7 @@ Linters zijn extensies en VScode heeft geen javascript linter al ingebouwd. Een 
 
 ## Wat voor linter zal ik gebruiken?
 Bekende linters zijn onder andere: ESLint, JSLint en JSHint
-Het zijn allemaal linters maar hebben ieder zijn eigen eigenschappen. ESLint is heel erg aanpasbaar, support JSX, en kan autoformat je javascript als je dat wilt. JSLint 
+Het zijn allemaal linters maar hebben ieder zijn eigen eigenschappen. ESLint is heel erg aanpasbaar, support JSX, en kan autoformat je javascript als je dat wilt. JSLint komt met veel opties waaruit je kan kiezen maar je kan buiten die opties niet veel aanpassen. JSHint Komt ook met veel opties waaruit je kan kiezen maar kan je maar aanpassen dan JSLint. 
 
 Ik heb voor ESLint gekozen om een aaltal redenen, de eerste reden is omdat heel veel mensen uit mijn klas ESLint hebben gedownload. Dit is handig omdat dit onze eerste keer is met het werken met een Linter, en doordat je dezelfde hebt kan je elkaar makkelijk helpen als het nodig is.
 Ook heb ik het gekozen omdat je veel regels kan aanpassen die de linter hanteert. Ik weet niet hoeveel ik ga gebruiken maar de optie is er in ieder geval. Ook support de linter JSX, dit is een soort HTML die net iets anders wordt geschreven en veel wordt gebruikt in de taal React. React ga ik mezelf aanleren in de zomer dus dat is dan handig meegenomen. Ook vind ik de website met de documentatie erg duidelijk en veel duidelijker dan de andere twee. 
