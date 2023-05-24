@@ -10,11 +10,12 @@ Must have:
 * Duidelijke interface, de interface moet voor zich spreken
 * Een check of je alles hebt ingevuld in de form
 * Duidelijk aangegeven fout meldingen
-* De applicatie moet binnen 0.1 seconde laden
 
 Should have:
-* Kunnen filteren, op locaties, toestellen, 
+* Kunnen filteren op locaties en toestellen
+* Een check in de backend of de locatie al bestaat of niet
 
 Could Have:
 * kunnen filteren op km vanaf je live locatie
 * Optie om meer locaties te laden omdat je de lijst vanaf de backend limit tot 40.
+* De applicatie moet binnen 0.2 seconde laden
