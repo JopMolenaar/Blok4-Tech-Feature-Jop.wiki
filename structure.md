@@ -1,4 +1,4 @@
-# applicatie structuur 
+# Applicatie structuur 
 In de backend wordt data meegegeven aan de handlebars template engine. Van deze data wordt een dynamische pagina gemaakt. Dit is een voorbeeld van een lijst waar dynamisch list items worden gemaakt aan de han van hoeveel items er in de "result" zitten
 ```
      <ul>
