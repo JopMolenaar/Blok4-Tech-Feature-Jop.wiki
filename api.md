@@ -10,5 +10,7 @@ Mijn feature is een form waar je locaties kan toevoegen aan een pagina, ook kan 
 
 web api:
 - Geolocation API
+Bij deze api worden jou coordinaten opgevraagd. Deze is heel specifiek. Deze coordinaten ga ik gebruiken voor het maken van de google maps link. 
 
 externe api:
+- ip api waar aan de hand van jou ip, locatie gegevens worden gekoppeld. Deze ip adress is alleen niet heel specifiek en kan nogal afwijkend zijn. Alsnog ga ik hem gebruiken om de form automatisch in te laten vullen. 
